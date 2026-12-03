@@ -35,6 +35,10 @@
             CboNum = new ComboBox();
             BtnOK = new Button();
             BtnCls = new Button();
+            comboBox1 = new ComboBox();
+            label3 = new Label();
+            label4 = new Label();
+            button1 = new Button();
             SuspendLayout();
             // 
             // LstList
@@ -44,7 +48,7 @@
             LstList.Location = new Point(175, 8);
             LstList.Margin = new Padding(2);
             LstList.Name = "LstList";
-            LstList.Size = new Size(116, 94);
+            LstList.Size = new Size(154, 94);
             LstList.TabIndex = 0;
             // 
             // CboItem
@@ -55,6 +59,7 @@
             CboItem.Name = "CboItem";
             CboItem.Size = new Size(117, 23);
             CboItem.TabIndex = 1;
+            CboItem.SelectedIndexChanged += CboItem_SelectedIndexChanged;
             // 
             // label1
             // 
@@ -69,7 +74,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(8, 46);
+            label2.Location = new Point(8, 68);
             label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
             label2.Size = new Size(31, 15);
@@ -79,7 +84,7 @@
             // CboNum
             // 
             CboNum.FormattingEnabled = true;
-            CboNum.Location = new Point(49, 44);
+            CboNum.Location = new Point(49, 66);
             CboNum.Margin = new Padding(2);
             CboNum.Name = "CboNum";
             CboNum.Size = new Size(117, 23);
@@ -87,7 +92,7 @@
             // 
             // BtnOK
             // 
-            BtnOK.Location = new Point(94, 75);
+            BtnOK.Location = new Point(95, 106);
             BtnOK.Margin = new Padding(2);
             BtnOK.Name = "BtnOK";
             BtnOK.Size = new Size(71, 22);
@@ -98,7 +103,7 @@
             // 
             // BtnCls
             // 
-            BtnCls.Location = new Point(8, 75);
+            BtnCls.Location = new Point(9, 106);
             BtnCls.Margin = new Padding(2);
             BtnCls.Name = "BtnCls";
             BtnCls.Size = new Size(71, 22);
@@ -107,21 +112,64 @@
             BtnCls.UseVisualStyleBackColor = true;
             BtnCls.Click += BtnCls_Click;
             // 
+            // comboBox1
+            // 
+            comboBox1.DropDownStyle = ComboBoxStyle.Simple;
+            comboBox1.FormattingEnabled = true;
+            comboBox1.Location = new Point(49, 39);
+            comboBox1.Margin = new Padding(2);
+            comboBox1.Name = "comboBox1";
+            comboBox1.Size = new Size(117, 23);
+            comboBox1.TabIndex = 3;
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Location = new Point(8, 41);
+            label3.Margin = new Padding(2, 0, 2, 0);
+            label3.Name = "label3";
+            label3.Size = new Size(31, 15);
+            label3.TabIndex = 4;
+            label3.Text = "單價";
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Location = new Point(95, 155);
+            label4.Margin = new Padding(2, 0, 2, 0);
+            label4.Name = "label4";
+            label4.Size = new Size(0, 15);
+            label4.TabIndex = 4;
+            // 
+            // button1
+            // 
+            button1.Location = new Point(8, 151);
+            button1.Name = "button1";
+            button1.Size = new Size(75, 23);
+            button1.TabIndex = 7;
+            button1.Text = "計算總額";
+            button1.UseVisualStyleBackColor = true;
+            button1.Click += BtnTotal_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(305, 114);
+            ClientSize = new Size(340, 190);
+            Controls.Add(button1);
             Controls.Add(BtnCls);
             Controls.Add(BtnOK);
+            Controls.Add(label4);
+            Controls.Add(label3);
             Controls.Add(label2);
+            Controls.Add(comboBox1);
             Controls.Add(CboNum);
             Controls.Add(label1);
             Controls.Add(CboItem);
             Controls.Add(LstList);
             Margin = new Padding(2);
             Name = "Form1";
-            Text = "Form1";
+            Text = "43050222陳冠霖";
             Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();
@@ -137,5 +185,9 @@
         private ComboBox CboNum;
         private Button BtnOK;
         private Button BtnCls;
+        private ComboBox comboBox1;
+        private Label label3;
+        private Label label4;
+        private Button button1;
     }
 }
